@@ -78,6 +78,18 @@ From the UTM past-exams archive (no solutions posted). Newest first; the Aug 202
 
 ### Past term tests
 
+> [!example]- Winter 2026 Make-Up Test: long answer (posted on our Make-Up Test page to study for the final; for students who missed Test 1 or 2, so it spans both tests)
+> ![[Make_Up_Script.pdf#height=800]]
+
+> [!success]- Winter 2026 Make-Up Test: long answer: Solutions
+> ![[Make_Up_Solutions.pdf#height=800]]
+
+> [!example]- Winter 2026 Make-Up Test: multiple choice
+> ![[Make_Up_MC.pdf#height=800]]
+
+> [!success]- Winter 2026 Make-Up Test: multiple choice: Solutions
+> ![[Make_Up_MC_Sols.pdf#height=800]]
+
 > [!example]- Winter term Test 1 (blank script)
 > ![[Term_Test_1_Script.pdf#height=800]]
 

@@ -14,6 +14,16 @@ tags: [mat102, final, outline]
 - **When:** Tuesday, **Dec 15, 2026**, 9 AM–12 PM (from your To-Do; confirm on the official UTM exam schedule).
 - **Where:** RA Gym A/B (from your To-Do; confirm on the official schedule).
 - **Aids:** TBA.
+
+**Official (Quercus "Final Exam Information" page, updated 25 Nov):** Tuesday, Dec 15, 9:00 AM – 12:00 PM. **No aids of any kind** (no calculators). Rooms by family name; rooms can change, so re-check on the day:
+
+| Room | Family name |
+|---|---|
+| Gym A/B | A–S |
+| Gym C | T–Z |
+
+Missed exam for illness/emergency: petition for a deferred exam (instructors can't accommodate).
+
 - **Quiz 5** is next week and focuses on **Weeks 9 and 10**. If you wrote Quizzes 1–4 and miss Quiz 5, its weight moves to the final exam (Week 11 announcement).
 
 ## Format
@@ -50,4 +60,4 @@ Earlier material: [[MAT102 Test 2 Outline]], [[W00 - 102 Course Definitions and 
 ## Practice materials
 - [[MAT102 Final Exam Problem Set]].
 - Reading exercises (end of `10InductionI.pdf`), Week 10 in-class exercises, Week 11 tutorial activity (all in `Downloads\mat102`).
-- The Make-Up Test, once posted.
+- Winter 2026 Make-Up Test + solutions (long answer and multiple choice), embedded in [[MAT102 Final Exam Problem Set]]; files in `Downloads\mat102\assessments`. Our own Make-Up Test is Tue Dec 1, 7:10–9pm, CC1080 (registered students only).

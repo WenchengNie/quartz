@@ -68,6 +68,7 @@ flowchart LR
     U4 --> f7["Rolle's Theorem and the Mean Value Theorem"]
     U4 --> f8["Applied Optimization"]
     U4 --> f9["L'Hôpital's Rule and Indeterminate Forms"]
+    U4 --> f10["Concavity, Asymptotes and Curve Sketching"]
     RV --> e5["Week 10 Tutorial Problems"]
 
     RV --> e1["137 Course Definitions and Proof Structures"]
@@ -77,7 +78,7 @@ flowchart LR
     RV --> e6["MAT137 Final Exam Study Guide"]
     RV --> e7["MAT137 Final Exam Problem Set"]
 
-    class a1,a2,a3,a4,a5,a6,b1,b2,b3,b4,b5,b6,b7,b8,c1,c2,c3,c4,c5,c6,c7,c8,c9,f1,f2,f3,f4,f5,d1,d2,d3,d4,d5,f6,f7,f8,f9,e1,e2,e3,e4,e5,e6,e7 internal-link
+    class a1,a2,a3,a4,a5,a6,b1,b2,b3,b4,b5,b6,b7,b8,c1,c2,c3,c4,c5,c6,c7,c8,c9,f1,f2,f3,f4,f5,d1,d2,d3,d4,d5,f6,f7,f8,f9,f10,e1,e2,e3,e4,e5,e6,e7 internal-link
 ```
 
 ## Lesson links
@@ -121,6 +122,7 @@ flowchart LR
 7. [[W10 - Rolle's Theorem and the Mean Value Theorem|Rolle's Theorem and the Mean Value Theorem]]
 8. [[W11 - Applied Optimization|Applied Optimization]] (Week 11)
 9. [[W11 - L'Hôpital's Rule and Indeterminate Forms|L'Hôpital's Rule and Indeterminate Forms]] (Week 11)
+10. [[W12 - Concavity, Asymptotes and Curve Sketching|Concavity, Asymptotes and Curve Sketching]] (Week 12)
 
 **Extra topics**
 - [[W04 - Bounded Times Zero Limit|Bounded Times Zero Limit]]

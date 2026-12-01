@@ -11,6 +11,7 @@ Study mash for the final. Coverage is **TBA** (see [[MAT137 Final Exam Study Gui
 
 - [ ] Part A: Week 11 lecture problems (optimization, L'Hôpital)
 - [ ] Part B: Week 11 tutorial (inverse trig)
+- [ ] Part C: Week 12 tutorial (MVT and optimization)
 - [ ] Past tests (PDF)
 
 ---
@@ -89,6 +90,60 @@ The remaining tutorial problems (arcsec derivative, Rolle/local-extrema true-fal
 
 ---
 
+## Part C: Week 12 tutorial (MVT and optimization)
+
+From `mat137-f26-tutorial-week12.pdf`. The official solutions file unlocks on Quercus on Wed 2 Dec; the solutions below are worked out here, so compare them with it once it's posted. Background: [[W10 - Rolle's Theorem and the Mean Value Theorem|Rolle's Theorem and the Mean Value Theorem]], [[W11 - Applied Optimization|Applied Optimization]], [[W12 - Concavity, Asymptotes and Curve Sketching|Concavity, Asymptotes and Curve Sketching]].
+
+### ⭐ C1. Three intersections
+$f$ is twice differentiable on $\mathbb R$ and its graph meets some straight line at three or more points. Prove $\exists c\in\mathbb R$ with $f''(c)=0$.
+
+> [!success]- Solution
+> Let the line be $y=mx+k$ and let $a<b<d$ be three intersection points. Define $g(x)=f(x)-(mx+k)$, twice differentiable on $\mathbb R$, with $g(a)=g(b)=g(d)=0$.
+> - Rolle on $[a,b]$: $g$ is continuous on $[a,b]$, differentiable on $(a,b)$, $g(a)=g(b)$, so $\exists p\in(a,b)$ with $g'(p)=0$.
+> - Rolle on $[b,d]$: likewise $\exists q\in(b,d)$ with $g'(q)=0$. Note $p<b<q$.
+> - $g'$ is differentiable (so continuous) on $[p,q]$ and $g'(p)=g'(q)=0$. Rolle on $g'$: $\exists c\in(p,q)$ with $g''(c)=0$.
+>
+> Since $g''=f''$ (the line has second derivative $0$), $f''(c)=0$. $\blacksquare$
+
+### C2. Strategy discussion
+How do you find the global max/min of a continuous $f$ on an interval $I$ when $I$ is closed, open, or half-open?
+
+> [!success]- Solution
+> - **Closed $[a,b]$:** EVT guarantees both exist. Compare $f$ at the critical points in $(a,b)$ and at $a,b$; the largest/smallest values win.
+> - **Open or half-open:** no EVT, so extrema may not exist. Use the sign of $f'$: if $f$ increases then decreases with a single critical point $c$, $c$ is a global max. With more critical points, the sign chart alone can't decide; compare values with the **limits** at the open ends (e.g. a local max at $1$ can be beaten if $f\to\infty$ at an open end).
+
+### C3. Hamster beds
+Open-top box, square base, volume $1000\text{ cm}^3$. Base material $\$2/\text{cm}^2$, sides $\$3/\text{cm}^2$. Each bed sells for $\$1250$. Profitable?
+
+> [!success]- Solution
+> Base side $x>0$, height $y=\frac{1000}{x^2}$. Cost:
+> $$C(x)=2x^2+3\cdot4xy=2x^2+\frac{12000}{x},\qquad x\in(0,\infty).$$
+> $C'(x)=4x-\frac{12000}{x^2}=0\iff x^3=3000\iff x=\sqrt[3]{3000}\approx14.42$ cm. $C'<0$ before and $C'>0$ after, so this is the global min on $(0,\infty)$.
+> Using $x^3=3000$: $\frac{12000}{x}=\frac{4x^3}{x}=4x^2$, so $C_{\min}=6x^2=6\cdot3000^{2/3}\approx\$1248.05$.
+> **Yes, but barely:** about $\$1.95$ profit per bed with the cheapest design.
+
+### C4. Insulation over 10 years
+Uninsulated: $\$400$/year. With $x$ cm of insulation: $\frac{800}{2+x}$ dollars/year, plus $\$100$ per cm to install. Maximum savings over 10 years?
+
+> [!success]- Solution
+> Total 10-year cost $T(x)=100x+\frac{8000}{2+x}$, $x\in[0,\infty)$ (note $T(0)=4000$, the uninsulated cost).
+> $T'(x)=100-\frac{8000}{(2+x)^2}=0\iff(2+x)^2=80\iff x=4\sqrt5-2\approx6.94$ cm. $T'<0$ before, $T'>0$ after: global min.
+> $T_{\min}=100(4\sqrt5-2)+\frac{8000}{4\sqrt5}=400\sqrt5-200+400\sqrt5=800\sqrt5-200\approx\$1588.85.$
+> **Savings:** $4000-(800\sqrt5-200)=4200-800\sqrt5\approx\boxed{\$2411}$.
+
+### C5. NBA commercial
+Uses a graph of $h(t)$ (extra sales vs. ad length); see the PDF. Key idea: profit $P(t)=100000\,h(t)-50000t$ on the **closed** interval $[0,60]$, so $P'(t)=0\iff h'(t)=\frac12$ (slope $\frac12$ on the graph). Compare those points with the endpoints.
+
+### ⭐ C6. Challenge: the lake
+Circular lake of radius $R$; go from $A$ to the diametrically opposite $B$, rowing (speed $v_2$) to some $C$ then running (speed $v_1>v_2$) along the shore.
+
+> [!success]- Solution
+> Let $\theta=\angle CAB\in[0,\frac\pi2]$. The chord $AC$ has length $2R\cos\theta$ and the arc $CB$ subtends a central angle $2\theta$, so it has length $2R\theta$:
+> $$T(\theta)=\frac{2R\cos\theta}{v_2}+\frac{2R\theta}{v_1},\qquad T''(\theta)=-\frac{2R\cos\theta}{v_2}<0\text{ on }(0,\tfrac\pi2).$$
+> $T$ is concave down, so its one critical point is a **max**, and the min is at an endpoint: $T(0)=\frac{2R}{v_2}$ (row straight across) or $T(\frac\pi2)=\frac{\pi R}{v_1}$ (run the whole way). Run if $\frac{v_1}{v_2}>\frac\pi2$, row if $\frac{v_1}{v_2}<\frac\pi2$, tie if equal. Never mix. (Matches the tutorial's conclusion: always check the endpoints.)
+
+---
+
 ## Past tests (PDF)
 
 Not transcribed: these are the original PDFs, shown right here. Click a box to open it. Official final-exam coverage is TBA, so check it before relying on any of these.
@@ -101,6 +156,12 @@ From the UTM past-exams archive (no solutions posted). This is the **full-year M
 > ![[MAT137Y Apr 2023 Final Exam.pdf#height=800]]
 
 ### Past term tests
+
+> [!example]- Fall 2026 Make-Up Test (our own; for students who missed a term test, so it mixes Test 1 and Test 2 material)
+> ![[mat137-f26-makeup.pdf#height=800]]
+
+> [!success]- Fall 2026 Make-Up Test (our own): Solutions
+> ![[mat137-f26-makeup-sol.pdf#height=800]]
 
 > [!example]- Fall 2026 Test 2 (our own)
 > ![[mat137-f26-test2.pdf#height=800]]

@@ -8,7 +8,7 @@ tags: [mat137, final, study-guide]
 # MAT137 Final Exam — Study Guide
 
 > [!warning] Created by the course sync before the official exam info page exists
-> The Week 11–12 slides say an **exam info page** will appear on Quercus around the beginning of Week 12. Until then, Format and Coverage are **TBA**. Do not trust anything below that isn't marked as official.
+> The Week 11–12 slides say an **exam info page** will appear on Quercus around the beginning of Week 12. (Week 12 guide, 29 Nov: "A Final Exam info page will go up soon"; extra office hours planned Tue 8 – Sat 12 Dec.) Until then, Format and Coverage are **TBA**. Do not trust anything below that isn't marked as official.
 
 ## Logistics
 - **When:** Sunday, **Dec 13, 2026**, 1–4 PM (from your To-Do; confirm on the official UTM final exam schedule).
@@ -29,7 +29,7 @@ TBA (exam info page, Week 12).
 | 11 | Applied optimization (6.3–6.4) | [[W11 - Applied Optimization\|Applied Optimization]] |
 | 11 | Indeterminate forms and L'Hôpital's rule (6.5–6.12) | [[W11 - L'Hôpital's Rule and Indeterminate Forms\|L'Hôpital's Rule and Indeterminate Forms]] |
 | 11 tutorial | Inverse trig functions, local extrema | [[W09 - Inverse Trig - arctan\|Inverse Trig - arctan]], [[W09 - Local Extrema and Critical Points\|Local Extrema and Critical Points]] |
-| 12 | Concavity, inflection points, asymptotes, curve sketching (videos 6.13–6.18) | not yet in the vault |
+| 12 | Concavity, inflection points, asymptotes, curve sketching (videos 6.13–6.18) | [[W12 - Concavity, Asymptotes and Curve Sketching\|Concavity, Asymptotes and Curve Sketching]] |
 | — | 2SA4 | — |
 
 Earlier material: see [[MAT137 Test 2 Study Guide]] and [[W00 - 137 Course Definitions and Proof Structures|137 Course Definitions and Proof Structures]].
@@ -51,4 +51,5 @@ Earlier material: see [[MAT137 Test 2 Study Guide]] and [[W00 - 137 Course Defin
 **Practice problems and links to past tests: [[MAT137 Final Exam Problem Set]].**
 - Week 11–12 slides (`Downloads\mat137\lectures\mat137-f26-slides-w11-12.pdf`).
 - Week 11 tutorial and solutions (`Downloads\mat137\tutorials`).
-- Past tests: Fall 2026 Test 2 + solutions, Fall 2025 Make-Up Test (`Downloads\mat137\assessments`).
+- Week 12 tutorial (`Downloads\mat137\tutorials\mat137-f26-tutorial-week12.pdf`; solutions unlock on Quercus Wed 2 Dec).
+- Past tests: Fall 2026 Test 2 + solutions, Fall 2026 Make-Up Test + solutions, Fall 2025 Make-Up Test (`Downloads\mat137\assessments`).

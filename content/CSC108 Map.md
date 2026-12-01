@@ -17,7 +17,8 @@ flowchart LR
     U2["Unit 2: Control Flow and Lists (Test 2)"]
     U3["Unit 3: Files and CSVs (Test 2)"]
     U4["Unit 4: Dictionaries and Design"]
-    U5["Unit 5: Testing (Week 9+, after Test 2)"]
+    U5["Unit 5: Testing, Sorting and Searching (Week 9+, after Test 2)"]
+    U6["Unit 6: Object Oriented Programming (Week 12)"]
     EX["Extra notes"]
     RV["Review and Test Prep"]
 
@@ -26,6 +27,7 @@ flowchart LR
     C --> U3
     C --> U4
     C --> U5
+    C --> U6
     C --> EX
     C --> RV
 
@@ -54,19 +56,24 @@ flowchart LR
     U5 --> f3["Regular Expressions"]
     U5 --> f4["Sorting Algorithms (Selection, Insertion, Bubble)"]
     U5 --> f5["Time Complexity and Big-Oh"]
+    U5 --> f6["Searching (Linear and Binary Search)"]
+
+    U6 --> g1["Classes and Object Oriented Programming"]
+    U6 --> g2["Default Parameters and Functions as Arguments"]
 
     EX --> x1["Functions, Scope and Doctests"]
     EX --> x2["Strings, Loops and Accumulators"]
     EX --> x3["Aliasing, Loops and Operators"]
     EX --> x4["File IO - Reading and Writing Files"]
     EX --> x5["PCRS Practice - Dictionaries, Files and Palindromes"]
+    EX --> x6["PCRS Practice - Sorting Analysis and Run Time"]
 
     RV --> e1["CSC108 Test 2 Study Guide"]
     RV --> e2["Test Cheat Sheet - Methods and Built-ins"]
     RV --> e3["CSC108 Final Exam Study Guide"]
     RV --> e4["CSC108 Final Exam Problem Set"]
 
-    class a1,a2,a3,b1,b2,b3,b4,b5,b6,b7,c1,c2,c3,d1,d2,d3,f1,f2,f3,f4,f5,x1,x2,x3,x4,x5,e1,e2,e3,e4 internal-link
+    class a1,a2,a3,b1,b2,b3,b4,b5,b6,b7,c1,c2,c3,d1,d2,d3,f1,f2,f3,f4,f5,f6,g1,g2,x1,x2,x3,x4,x5,x6,e1,e2,e3,e4 internal-link
 ```
 
 ## Lesson links
@@ -95,12 +102,17 @@ flowchart LR
 2. [[W08A - Tuples and Nested Dictionaries|Tuples and Nested Dictionaries]]
 3. [[W08C - Lazy Literature (Random Text Generation)|Lazy Literature (Random Text Generation)]]
 
-**Unit 5: Testing (Week 9+, after Test 2)**
+**Unit 5: Testing, Sorting and Searching (Week 9+, after Test 2)**
 1. [[W09B - Testing - Choosing Test Cases|Testing - Choosing Test Cases]]
 2. [[W09 - Testing with unittest and Mutation|Testing with unittest and Mutation]]
 3. [[W09 - Regular Expressions|Regular Expressions]]
 4. [[W10 - Sorting Algorithms (Selection, Insertion, Bubble)|Sorting Algorithms (Selection, Insertion, Bubble)]] (Weeks 10–11)
 5. [[W11 - Time Complexity and Big-Oh|Time Complexity and Big-Oh]] (Week 11)
+6. [[W11 - Searching (Linear and Binary Search)|Searching (Linear and Binary Search)]] (Week 11, PCRS)
+
+**Unit 6: Object Oriented Programming (Week 12)**
+1. [[W12 - Classes and Object Oriented Programming|Classes and Object Oriented Programming]]
+2. [[W12 - Default Parameters and Functions as Arguments|Default Parameters and Functions as Arguments]]
 
 **Extra notes**
 - [[W02 - Functions, Scope and Doctests|Functions, Scope and Doctests]]
@@ -108,6 +120,7 @@ flowchart LR
 - [[W05 - Aliasing, Loops and Operators|Aliasing, Loops and Operators]]
 - [[W06 - File IO - Reading and Writing Files|File IO - Reading and Writing Files]]
 - [[W09 - PCRS Practice - Dictionaries, Files and Palindromes|PCRS Practice - Dictionaries, Files and Palindromes]]
+- [[W11 - PCRS Practice - Sorting Analysis and Run Time|PCRS Practice - Sorting Analysis and Run Time]]
 
 **Review**
 - [[CSC108 Test 2 Study Guide]]
