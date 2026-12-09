@@ -60,6 +60,7 @@ flowchart LR
 
     U6 --> g1["Classes and Object Oriented Programming"]
     U6 --> g2["Default Parameters and Functions as Arguments"]
+    U6 --> g3["Magic Methods and Class Inheritance"]
 
     EX --> x1["Functions, Scope and Doctests"]
     EX --> x2["Strings, Loops and Accumulators"]
@@ -73,7 +74,7 @@ flowchart LR
     RV --> e3["CSC108 Final Exam Study Guide"]
     RV --> e4["CSC108 Final Exam Problem Set"]
 
-    class a1,a2,a3,b1,b2,b3,b4,b5,b6,b7,c1,c2,c3,d1,d2,d3,f1,f2,f3,f4,f5,f6,g1,g2,x1,x2,x3,x4,x5,x6,e1,e2,e3,e4 internal-link
+    class a1,a2,a3,b1,b2,b3,b4,b5,b6,b7,c1,c2,c3,d1,d2,d3,f1,f2,f3,f4,f5,f6,g1,g2,g3,x1,x2,x3,x4,x5,x6,e1,e2,e3,e4 internal-link
 ```
 
 ## Lesson links
@@ -113,6 +114,7 @@ flowchart LR
 **Unit 6: Object Oriented Programming (Week 12)**
 1. [[W12 - Classes and Object Oriented Programming|Classes and Object Oriented Programming]]
 2. [[W12 - Default Parameters and Functions as Arguments|Default Parameters and Functions as Arguments]]
+3. [[W12C - Magic Methods and Class Inheritance|Magic Methods and Class Inheritance]]
 
 **Extra notes**
 - [[W02 - Functions, Scope and Doctests|Functions, Scope and Doctests]]
