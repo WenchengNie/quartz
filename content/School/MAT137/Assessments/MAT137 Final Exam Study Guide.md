@@ -27,7 +27,7 @@ tags: [mat137, final, study-guide]
 | Mon 7 Dec | 11–1 Fabian (MLC) · 3–4 John (MLC) · 3:30–4:30 Nadya (DH 3021) · 5–7 Sanchit (MLC) |
 | Tue 8 Dec | 9–12 Sanchit (Zoom) · 5–7 Fabian (MLC) |
 | Wed 9 Dec | 11–12 John (Zoom) · 12:30–1:30 Sobia (Zoom) · 2:30–4 Nadya (DH 3021) · 4–5 Giovanni (Zoom) |
-| Thu 10 Dec | 10–1 Mike (DH 3000) · 1–3 Ivan (DH 3033) · 3–5 Ehsaan (DH 3025) |
+| Thu 10 Dec | 10–1 Mike (DH 3000) · 1–3 Ivan (**DH 3000**, moved; updated Dec 9) · 3–5 Ehsaan (DH 3025 on the office hours page; his Dec 10 announcement says DH 3000) |
 | Fri 11 Dec | 2–6 Liam (MLC) · 4–7 Sanchit (Zoom) |
 | Sat 12 Dec | 11–2 Jacky (Zoom) · 3–5 Liam (Zoom) |
 
@@ -81,5 +81,6 @@ Earlier material: see [[MAT137 Test 2 Study Guide]] and [[W00 - 137 Course Defin
 - Week 11 tutorial and solutions (`Downloads\mat137\tutorials`).
 - Week 12 tutorial (`Downloads\mat137\tutorials\mat137-f26-tutorial-week12.pdf`; solutions are now open on the Quercus Lectures and tutorials page).
 - Past tests: Fall 2026 Test 2 + solutions, Fall 2026 Make-Up Test + solutions, Fall 2025 Make-Up Test (`Downloads\mat137\assessments`).
-- On the Quercus **Final exam** page (not downloaded yet): extra exam review problems (no full solutions), last year's Exam Jam slides with partial solutions/hints, and the **Fall 2025** and **Fall 2023** final exams (no solutions).
+- From the Quercus **Final exam** page, now in `Downloads\mat137\assessments` and embedded in the Problem Set: extra exam review problems (no full solutions), last year's Exam Jam slides with partial solutions/hints, and the **Fall 2025** and **Fall 2023** final exams (no solutions).
+- **New (Dec 9):** Ehsaan Hossain's annotated lecture slides for **Week 10** and **Week 11+12**, with his solutions to the Week 11+12 slide exercises he didn't finish in class. Quercus ➜ Lectures and tutorials ➜ L0101 with Ehsaan Hossain (not downloaded yet: `MAT137 Week 10.pdf`, `MAT137 Week 11 and 12.pdf`).
 - Supplementary videos (Week 12 guide): two optimization problems, L'Hôpital examples, curve sketching parts 1 and 2.

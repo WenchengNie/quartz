@@ -27,7 +27,7 @@ tags: [csc108, final, study-guide]
 |---|---|---|
 | Mon 7 Dec | no lecture for LEC0101/0102; 2 hours of office hours instead, anyone welcome | LEC0101/0102 lecture room |
 | Tue 8 Dec | no lectures for any section | — |
-| **Wed 9 Dec, 2–3 PM** | **Exam Jam review** | IB110 or Zoom |
+| **Wed 9 Dec, 2–3 PM** | **Exam Jam review**: logistics, then questions from a mock exam (slides and mock exam now on Quercus) | IB110 or Zoom |
 | Thu 10 Dec, 1–2 PM | Engineer | DH 3013 |
 | Fri 11 Dec, 10–11 AM | Engineer | Zoom |
 | Mon 14 Dec, 12–1 PM | Engineer | Zoom |
@@ -123,4 +123,5 @@ class NamedPoint(Point):
 **Practice questions and links to past tests: [[CSC108 Final Exam Problem Set]].**
 - PCRS Week 10–12 quests (worked answers in the notes above); Lab 9 (Regex, QuickTA) backup exercises in `Practical9.pdf`; Lab 10 (Sorting, Nov 30–Dec 3).
 - Past CSC108 exams: library link on the Quercus front page (sign-in required).
+- **New (Dec 9), Quercus front page, Week 12 ➜ Dec 9 Exam Jam:** **Mock Exam** (`CSC108_Mock_Final.pdf`) and **Exam Jam Slides** (`Final_Exam_Review_Lecture_Slides (2).pdf`). Not downloaded yet; open them on Quercus.
 - On the Quercus front page (not downloaded yet): `Files_Worksheet.pdf`, `Dictionaries.pdf`, `REGEX_worksheet.pdf`, `API_Exam.pdf`, and the Lab 10 instructions and starter code.
